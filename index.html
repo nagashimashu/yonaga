@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>午前一時のヨナガ</title>
+<meta name="description" content="眠れない夜に聴いていた配信の、画面の外で。選択肢で結末が変わる、短い恋愛ノベルゲームです。">
+<meta name="theme-color" content="#0d1c27">
+<meta property="og:title" content="午前一時のヨナガ">
+<meta property="og:description" content="眠れない夜に聴いていた配信の、画面の外で。選択肢で結末が変わる、短い恋愛ノベルゲームです。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <div id="bg"></div>
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <img id="chara" alt="" hidden>
+
+  <section id="title">
+    <h1></h1>
+    <p id="subtitle"></p>
+    <div class="menu">
+      <div id="episodes"></div>
+      <button id="btnCont" hidden>つづきから</button>
+    </div>
+    <div id="found"></div>
+    <p id="credit"></p>
+  </section>
+
+  <section id="play" hidden>
+    <header>
+      <div id="love" role="img"></div>
+      <nav>
+        <button id="btnSkip" aria-pressed="false">早送り</button>
+        <button id="btnLog">履歴</button>
+        <button id="btnSound" aria-pressed="true">音 入</button>
+        <button id="btnTitle">タイトル</button>
+      </nav>
+    </header>
+    <aside id="live-panel" aria-label="配信のコメント欄" hidden><div id="onair"><b>LIVE</b><span id="viewers"></span></div><div id="chat"></div></aside>
+    <div id="choices"></div>
+    <div id="box">
+      <div id="who"></div>
+      <p id="text" aria-hidden="true"></p>
+      <p id="live" class="sr" aria-live="polite"></p>
+      <button id="next" aria-label="次へ"></button>
+    </div>
+  </section>
+
+  <section id="ending" hidden>
+    <p>結末</p>
+    <h2></h2>
+    <p id="endNote"></p>
+    <div class="menu"><button id="btnNext" hidden></button><button id="btnRetry">選択をやり直す</button><button id="btnBack">タイトルへ</button></div>
+  </section>
+
+  <dialog id="log" aria-label="会話の履歴"><div id="logList" tabindex="0"></div><button id="logClose">閉じる</button></dialog>
+</main>
+<script src="scenario.js"></script>
+<script src="scenario2.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

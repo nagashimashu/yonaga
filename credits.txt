@@ -1,0 +1,55 @@
+「午前一時のヨナガ」素材の出典
+
+■ 立ち絵 assets/characters/wata11_*.webp（12枚）
+  素材名：立ち絵素材 女性11（入院患者）
+  作者：わたおび（わたおきば）
+  配布元：https://wataokiba.net/2019/03/07/josei11/
+  規約：https://wataokiba.net/ の「利用規約」と「Q&A」（2026-12-30 に確認）
+  条件：自作ゲームでの利用と加工は可。クレジット表記は任意。
+        素材自体の再配布と販売、自作と偽ることは禁止。
+        商用利用は個人・法人とも可だが、事前に用途を連絡してほしいとのこと
+  加工した点：腰から上に切り抜き、2倍に拡大してWebPに変換。
+        shy は頬紅を、live_* はヘッドホンを描き足し
+
+■ 背景 assets/backgrounds/room_night.webp
+  素材名：一人部屋２（夜・ランプON）
+  作者：みんちり（みんちりえ） https://min-chi.material.jp/fm/bg_c/single_room2/
+  加工した点：少し明るくした
+
+■ 背景 assets/backgrounds/river_dawn.webp
+  素材名：川沿いの土手の遊歩道（夕方）
+  作者：みんちり（みんちりえ） https://min-chi.material.jp/fm/bg_c/levee_trail/
+  加工した点：夕方の色を夜明けの色に変更
+
+  みんちりえの条件：商用利用と加工は可。クレジット表記は任意（あるとうれしいとのこと）。
+        素材としての再配布と販売は、加工の有無に関わらず禁止（2026-12-30 に確認）
+
+■ 背景 assets/backgrounds/laundry_night.webp
+  素材名：コインランドリー（Laundromat1）
+  作者：くらげ（ゲームまてりあるず） https://game-materials.com/laundromat/
+  規約：https://game-materials.com/userpolicy/（2026-12-30 に確認）
+  条件：自作ゲームでの利用、商用利用、加工は可。リンクは任意。素材としての再配布と販売は禁止
+  注意：画像生成AI（Nano Banana）で作られた素材
+  加工した点：窓の外を昼から夜に変更
+
+■ 雨音・環境音・効果音
+  game.js 内で合成（音声ファイルなし）
+
+■ 音楽 assets/audio/bgm_stream.mp3（配信の場面）
+  曲名：Chill lofi inspired
+  作者：omfgdude https://opengameart.org/content/chill-lofi-inspired
+  条件：CC0（商用利用・加工可、クレジット表記は不要）（2026-12-30 に確認）
+
+■ 音楽 assets/audio/bgm_laundry.mp3（コインランドリーの場面）
+  曲名：Lofi again
+  作者：omfgdude https://opengameart.org/content/lofi-again
+  条件：CC0（同上）
+
+■ 音楽 assets/audio/bgm_dawn.mp3（夜明けの場面）
+  曲名：ゆるやかな朝焼け
+  作者：甘茶（甘茶の音楽工房） https://amachamusic.chagasi.com/
+  規約：https://amachamusic.chagasi.com/terms.html（2026-12-30 に確認）
+  条件：ゲームでの利用、商用利用、加工は可。クレジット表記は任意。
+        音楽だけの販売と二次配布、自作と偽ること、JASRACなどへの登録、YouTubeのコンテンツID登録は禁止
+
+  3曲とも加工した点：音量をそろえ、曲の終わりの無音を整えた（Lofi again は終わりにフェードアウトを追加）
